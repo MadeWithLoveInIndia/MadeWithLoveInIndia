@@ -1,0 +1,12 @@
+{
+  "$schema": "http://madewithloveinindia.org/schema.json",
+  "type": "app",
+  "name": "Fitness Tracker",
+  "tagline": "Indian-diet tracker and walk coach for Android",
+  "url": "https://github.com/yashgumaste/fitness-tracker",
+  "description": "Track Indian meals, steps, walks, water and sleep, with an AI coach that plans your day. Built in Material 3 Expressive, and your data stays on your phone.",
+  "logo": "https://raw.githubusercontent.com/yashgumaste/fitness-tracker/main/assets/icon-only.png",
+  "founded": 2026,
+  "city": "Thane",
+  "state": "maharashtra"
+}
